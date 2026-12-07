@@ -316,5 +316,5 @@ ch11 在同一套服务上加入 OpenTelemetry、Prometheus 与 `AgentTrace`，�
 ## 📚 扩展阅读与参考资料
 
 - [MDN: Server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events)
-- [Gin documentation](https://gin-gonic.com/docs/)
+- [Gin documentation](https://gin-gonic.com/en/docs/)
 - [GORM documentation](https://gorm.io/docs/)
